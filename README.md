@@ -17,25 +17,12 @@ requires PHP 8.2 or later; it does not change the upstream package.
 
 ## Installation
 
-The package is available on GitHub and has not been registered on Packagist yet.
-Add a VCS repository to the consuming application's `composer.json`:
-
-```json
-{
-    "repositories": [
-        {
-            "type": "vcs",
-            "url": "https://github.com/IDFocus/oauth2-http-client-jwt"
-        }
-    ]
-}
-```
-
-Then install the main development branch:
-
 ```shell
-composer require idfocus/oauth2-http-client-jwt:dev-main
+composer require idfocus/oauth2-http-client-jwt
 ```
+
+Releases are distributed through
+[Packagist](https://packagist.org/packages/idfocus/oauth2-http-client-jwt).
 
 ### Local checkout
 
